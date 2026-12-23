@@ -66,8 +66,6 @@ if __name__ == "__main__":
     print(f"Breakdown: {breakdown}")
     
     if score < 3.0:
-        print("
-[WARNING] 'Specification Gap' Detected: Firm cannot support dynamic SoH reporting.")
+        print("\n[WARNING] 'Specification Gap' detected: this profile may not support dynamic SoH reporting.")
     else:
-        print("
-[SUCCESS] Firm meets requirements for 2027 Circular Economy compliance.")
+        print("\n[RESULT] High maturity on this self-assessment. This is not a confirmation of legal compliance.")
